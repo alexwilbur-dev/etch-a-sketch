@@ -12,4 +12,7 @@ for (let i = 0; i < gridSize * gridSize; i++) {
     grid.classList.add("grid");
     // Append the div to the container
     container.append(grid);
+    grid.addEventListener("mouseover", () => {
+        grid.style.backgroundColor = "#000"
+    });
 }
